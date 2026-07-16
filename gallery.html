@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gallery | Element Culture</title>
+<meta name="description" content="Moments from inside Element Culture — the studio itself and the open community it hosts, in Kochi." />
+<link rel="icon" href="public/element-logo-2.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="style-alt.css" />
+</head>
+<body class="theme-red alt-theme">
+
+<div id="ticker" class="alt-ticker" aria-hidden="true"><span class="alt-ticker__inner">✦ inside element culture ✦ the studio and the community it hosts ✦ not a showcase of equipment ✦ a hub for anyone ✦ inside element culture ✦ the studio and the community it hosts ✦ not a showcase of equipment ✦ a hub for anyone ✦ </span></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="index.html#top" class="nav__brand">
+    <img src="public/element-logo-2.png" alt="Element Culture" class="nav__logo">
+  </a>
+  <div class="nav__right">
+    <a href="contact.html" class="btn btn--solid nav__cta">Join The Hub</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span>Menu</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <ellipse cx="6" cy="18" rx="2.6" ry="2" fill="currentColor" stroke="none"/>
+        <ellipse cx="16" cy="16" rx="2.6" ry="2" fill="currentColor" stroke="none"/>
+        <path d="M8.5 18V6.5L18.5 4.5V16" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu-dropdown" id="menuDropdown">
+  <nav class="menu-dropdown__links" aria-label="Primary">
+    <a href="about.html"><span>01</span>About</a>
+    <a href="services.html"><span>02</span>Services</a>
+    <a href="gallery.html" aria-current="page"><span>03</span>Gallery</a>
+    <a href="team.html"><span>04</span>Team</a>
+    <a href="contact.html"><span>05</span>Contact</a>
+  </nav>
+  <div class="menu-dropdown__foot">
+    <p>Puliyat Lane, Elamakkara, Kochi – 682026</p>
+    <p><a href="tel:+919895314555">+91 98953 14555</a></p>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="page-header">
+    <div class="alt-ghost" aria-hidden="true">GALLERY</div>
+    <p class="eyebrow page-header__crumb" data-reveal>[03] / Gallery</p>
+    <h1 class="page-header__title" data-reveal>Inside the <em>culture</em>.</h1>
+    <p class="page-header__lede" data-reveal>
+      A mix of the studio itself and the open community it hosts — not just
+      polished studio-gear photography, because this is a hub for anyone,
+      not a showcase of equipment.
+    </p>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="moments" id="moments">
+    <div class="section-head section-head--center">
+      <p class="eyebrow" data-reveal>Moments</p>
+      <h2 data-reveal>Inside The <em>Culture</em></h2>
+    </div>
+    <div class="moments__grid" id="momentsGrid"></div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__top">
+    <img src="public/element-logo-1.png" alt="Element Culture" class="footer__logo">
+    <a href="#top" class="back-to-top" data-scroll>Back to top ↑</a>
+  </div>
+  <div class="footer__grid">
+    <div>
+      <p class="footer__heading">Studio</p>
+      <p>Puliyat Lane, Elamakkara</p>
+      <p>Kochi – 682026</p>
+    </div>
+    <div>
+      <p class="footer__heading">Contact</p>
+      <p><a href="tel:+919895314555">+91 98953 14555</a></p>
+      <p><a href="mailto:hello@elementstudio.in">hello@elementstudio.in</a></p>
+    </div>
+    <div>
+      <p class="footer__heading">Explore</p>
+      <p><a href="about.html">About</a></p>
+      <p><a href="services.html">Services</a></p>
+      <p><a href="gallery.html">Gallery</a></p>
+      <p><a href="team.html">Team</a></p>
+    </div>
+    <div>
+      <p class="footer__heading">Follow</p>
+      <p><a href="#">Instagram</a></p>
+      <p><a href="#">YouTube</a></p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>&copy; 2026 Element Culture — by RM Productions</span>
+    <span>Kochi, India</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

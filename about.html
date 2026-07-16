@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About | Element Culture</title>
+<meta name="description" content="Element Culture, by RM Productions — a recording studio and open talent hub in Kochi. No auditions, no criteria: come perform, record, and learn." />
+<link rel="icon" href="public/element-logo-2.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="style-alt.css" />
+</head>
+<body class="theme-yellow alt-theme">
+
+<div id="ticker" class="alt-ticker" aria-hidden="true"><span class="alt-ticker__inner">✦ element culture — kochi ✦ no auditions, no criteria ✦ come perform, record, and learn ✦ open hub, run by rm productions ✦ element culture — kochi ✦ no auditions, no criteria ✦ come perform, record, and learn ✦ open hub, run by rm productions ✦ </span></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="index.html#top" class="nav__brand">
+    <img src="public/element-logo-2.png" alt="Element Culture" class="nav__logo">
+  </a>
+  <div class="nav__right">
+    <a href="contact.html" class="btn btn--solid nav__cta">Join The Hub</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span>Menu</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <ellipse cx="6" cy="18" rx="2.6" ry="2" fill="currentColor" stroke="none"/>
+        <ellipse cx="16" cy="16" rx="2.6" ry="2" fill="currentColor" stroke="none"/>
+        <path d="M8.5 18V6.5L18.5 4.5V16" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu-dropdown" id="menuDropdown">
+  <nav class="menu-dropdown__links" aria-label="Primary">
+    <a href="about.html" aria-current="page"><span>01</span>About</a>
+    <a href="services.html"><span>02</span>Services</a>
+    <a href="gallery.html"><span>03</span>Gallery</a>
+    <a href="team.html"><span>04</span>Team</a>
+    <a href="contact.html"><span>05</span>Contact</a>
+  </nav>
+  <div class="menu-dropdown__foot">
+    <p>Puliyat Lane, Elamakkara, Kochi – 682026</p>
+    <p><a href="tel:+919895314555">+91 98953 14555</a></p>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="page-header">
+    <div class="alt-ghost" aria-hidden="true">ABOUT</div>
+    <p class="eyebrow page-header__crumb" data-reveal>[01] / About</p>
+    <h1 class="page-header__title" data-reveal>The idea behind <em>the room</em>.</h1>
+    <p class="page-header__lede" data-reveal>
+      Element Culture is a working recording studio in Kochi run by RM Productions —
+      and, just as much, an open hub for anyone with musical talent to come perform,
+      record, and learn. No auditions, no portfolio, no criteria.
+    </p>
+  </section>
+
+  <!-- MANIFESTO — scroll-scrubbed text mask -->
+  <section class="manifesto" id="manifesto">
+    <div class="manifesto__inner">
+      <p class="manifesto__kicker eyebrow" data-reveal>The Idea</p>
+      <h2 class="manifesto__statement" data-scrub-text>
+        A recording studio is just a room until someone without a plan, a
+        portfolio, or permission walks in and makes something real. That's
+        who this is built for.
+      </h2>
+    </div>
+  </section>
+
+  <!-- NO CRITERIA -->
+  <section class="access" id="access">
+    <div class="access__sticky" data-reveal>
+      <p class="eyebrow">How It Works</p>
+      <h2>Come As You <em>Are</em></h2>
+      <p class="access__sub">No auditions, no portfolio review, no minimum skill level. Just a few honest ground rules.</p>
+    </div>
+    <div class="access__list">
+      <article class="access-card" data-reveal>
+        <span class="access-card__num">01</span>
+        <h3>No Auditions</h3>
+        <p>You don't try out to belong here. If you make music, or want to start, you're already in.</p>
+      </article>
+      <article class="access-card" data-reveal>
+        <span class="access-card__num">02</span>
+        <h3>Every Skill Level</h3>
+        <p>First song ever or twentieth year performing — the room doesn't ask which.</p>
+      </article>
+      <article class="access-card" data-reveal>
+        <span class="access-card__num">03</span>
+        <h3>Every Genre, Every Age</h3>
+        <p>Classical, hip-hop, folk, film score, spoken word. Fourteen years old or seventy.</p>
+      </article>
+      <article class="access-card" data-reveal>
+        <span class="access-card__num">04</span>
+        <h3>Learning Is Welcome</h3>
+        <p>Half the people here are figuring it out as they go. That's the point, not a problem.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SPACES & STUDIOS — pinned horizontal gallery -->
+  <section class="spaces" id="spaces">
+    <div class="spaces__pin">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Inside Element</p>
+        <h2 data-reveal>Spaces &amp; <em>Studios</em></h2>
+      </div>
+      <div class="spaces__track" id="spacesTrack">
+        <article class="space-panel">
+          <div class="space-panel__media" data-cursor="View">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1400&q=80&auto=format&fit=crop" alt="Element's main recording room, console and guitars">
+          </div>
+          <div class="space-panel__copy">
+            <span>01 / The Recording Room</span>
+            <p>Treated, acoustically honest, and open to anyone booking a session — not reserved for a favoured few.</p>
+          </div>
+        </article>
+        <article class="space-panel">
+          <div class="space-panel__media" data-cursor="View">
+            <img src="https://images.unsplash.com/photo-1627667051255-cfb8a0c48320?w=1400&q=80&auto=format&fit=crop" alt="Live room with a drum kit set up">
+          </div>
+          <div class="space-panel__copy">
+            <span>02 / The Live Room</span>
+            <p>Full band, solo looping rig, or a first attempt at playing with other people — this room hosts all of it.</p>
+          </div>
+        </article>
+        <article class="space-panel">
+          <div class="space-panel__media" data-cursor="View">
+            <img src="https://images.unsplash.com/photo-1531651008558-ed1740375b39?w=1400&q=80&auto=format&fit=crop" alt="Vocal booth with condenser microphone">
+          </div>
+          <div class="space-panel__copy">
+            <span>03 / The Vocal Booth</span>
+            <p>For singers, voice artists, and podcast hosts — first-timers get the same mic as anyone else.</p>
+          </div>
+        </article>
+        <article class="space-panel">
+          <div class="space-panel__media" data-cursor="View">
+            <img src="https://images.unsplash.com/photo-1769867303328-818dc70f87d6?w=1400&q=80&auto=format&fit=crop" alt="Production desk with MIDI controller">
+          </div>
+          <div class="space-panel__copy">
+            <span>04 / The Production Desk</span>
+            <p>Arrangement, beat-making, and mixing — open for booking, not locked behind a client roster.</p>
+          </div>
+        </article>
+        <article class="space-panel">
+          <div class="space-panel__media" data-cursor="View">
+            <img src="https://images.unsplash.com/photo-1653538532920-979f6bafde53?w=1400&q=80&auto=format&fit=crop" alt="Two people playing guitar together in a lounge space">
+          </div>
+          <div class="space-panel__copy">
+            <span>05 / The Creative Space</span>
+            <p>A flexible room for writing, rehearsal, open mic nights, and just showing up to work on something.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__top">
+    <img src="public/element-logo-1.png" alt="Element Culture" class="footer__logo">
+    <a href="#top" class="back-to-top" data-scroll>Back to top ↑</a>
+  </div>
+  <div class="footer__grid">
+    <div>
+      <p class="footer__heading">Studio</p>
+      <p>Puliyat Lane, Elamakkara</p>
+      <p>Kochi – 682026</p>
+    </div>
+    <div>
+      <p class="footer__heading">Contact</p>
+      <p><a href="tel:+919895314555">+91 98953 14555</a></p>
+      <p><a href="mailto:hello@elementstudio.in">hello@elementstudio.in</a></p>
+    </div>
+    <div>
+      <p class="footer__heading">Explore</p>
+      <p><a href="about.html">About</a></p>
+      <p><a href="services.html">Services</a></p>
+      <p><a href="gallery.html">Gallery</a></p>
+      <p><a href="team.html">Team</a></p>
+    </div>
+    <div>
+      <p class="footer__heading">Follow</p>
+      <p><a href="#">Instagram</a></p>
+      <p><a href="#">YouTube</a></p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>&copy; 2026 Element Culture — by RM Productions</span>
+    <span>Kochi, India</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

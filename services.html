@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Services | Element Culture</title>
+<meta name="description" content="Recording, production, mixing and mastering, podcast services, instrument teaching, and creative space — at Element Culture, Kochi." />
+<link rel="icon" href="public/element-logo-2.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="style-alt.css" />
+</head>
+<body class="theme-green alt-theme">
+
+<div id="ticker" class="alt-ticker" aria-hidden="true"><span class="alt-ticker__inner">✦ recording ✦ mixing &amp; mastering ✦ music production ✦ podcast services ✦ instrument teaching ✦ creative space ✦ recording ✦ mixing &amp; mastering ✦ music production ✦ podcast services ✦ instrument teaching ✦ creative space ✦ </span></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="index.html#top" class="nav__brand">
+    <img src="public/element-logo-2.png" alt="Element Culture" class="nav__logo">
+  </a>
+  <div class="nav__right">
+    <a href="contact.html" class="btn btn--solid nav__cta">Join The Hub</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span>Menu</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <ellipse cx="6" cy="18" rx="2.6" ry="2" fill="currentColor" stroke="none"/>
+        <ellipse cx="16" cy="16" rx="2.6" ry="2" fill="currentColor" stroke="none"/>
+        <path d="M8.5 18V6.5L18.5 4.5V16" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu-dropdown" id="menuDropdown">
+  <nav class="menu-dropdown__links" aria-label="Primary">
+    <a href="about.html"><span>01</span>About</a>
+    <a href="services.html" aria-current="page"><span>02</span>Services</a>
+    <a href="gallery.html"><span>03</span>Gallery</a>
+    <a href="team.html"><span>04</span>Team</a>
+    <a href="contact.html"><span>05</span>Contact</a>
+  </nav>
+  <div class="menu-dropdown__foot">
+    <p>Puliyat Lane, Elamakkara, Kochi – 682026</p>
+    <p><a href="tel:+919895314555">+91 98953 14555</a></p>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="page-header">
+    <div class="alt-ghost" aria-hidden="true">SERVICES</div>
+    <p class="eyebrow page-header__crumb" data-reveal>[02] / Services</p>
+    <h1 class="page-header__title" data-reveal>Studio-grade <em>services</em>.</h1>
+    <p class="page-header__lede" data-reveal>
+      For when you need more than an open room — full production support, run
+      by the same people who keep the hub open to everyone.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-head section-head--center">
+      <p class="eyebrow" data-reveal>Also Here</p>
+      <h2 data-reveal>Professional <em>Services</em></h2>
+      <p class="section-head__sub" data-reveal>For when you need studio-grade production, not just a room to play in.</p>
+    </div>
+    <div class="services__grid">
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">01</span>
+        <h3>Recording Studio</h3>
+        <p>Full sessions for vocals, instruments, and bands, with in-house engineers.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">02</span>
+        <h3>Music Production</h3>
+        <p>Arrangement, beat-making, and session musicians shaping a track start to finish.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">03</span>
+        <h3>Mixing &amp; Mastering</h3>
+        <p>Radio-ready finishes — balance, depth, and loudness tuned for every platform.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">04</span>
+        <h3>Podcast Services</h3>
+        <p>Clean multi-host recording, editing, and export for interviews and spoken word.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">05</span>
+        <h3>Instrument Teaching</h3>
+        <p>Lessons in vocals, keys, and guitar for total beginners through to working musicians.</p>
+      </article>
+      <article class="service-card" data-reveal>
+        <span class="service-card__num">06</span>
+        <h3>Creative Space</h3>
+        <p>Book the room itself — for writing, rehearsal, playback, or just making noise.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="programs" id="programs">
+    <div class="programs__media" data-cursor="Watch">
+      <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1766509805884-f35e8d9089d4?w=1200&q=80&auto=format&fit=crop">
+        <source src="videos/community.mp4" type="video/mp4">
+      </video>
+      <div class="programs__scrim"></div>
+    </div>
+    <div class="programs__panel">
+      <p class="eyebrow eyebrow--on-dark" data-reveal>What's On</p>
+      <h2 class="on-dark" data-reveal>Perform. Learn. <em>Repeat.</em></h2>
+      <ul class="programs__list" data-reveal>
+        <li>
+          <h3>Open Mic Nights</h3>
+          <p>No sign-up sheet politics — first come, first play, any act, any instrument.</p>
+        </li>
+        <li>
+          <h3>Mentorship Sessions</h3>
+          <p>Time with an engineer or producer, one on one, no experience required to ask questions.</p>
+        </li>
+        <li>
+          <h3>Instrument Teaching</h3>
+          <p>Practical lessons in vocals, keys, and guitar — built for confidence, not grading.</p>
+        </li>
+        <li>
+          <h3>Community Workshops</h3>
+          <p>Group sessions on recording basics, songwriting, and production — walk-ins welcome.</p>
+        </li>
+      </ul>
+      <a href="contact.html" class="btn btn--solid">Ask About What's Next</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__top">
+    <img src="public/element-logo-1.png" alt="Element Culture" class="footer__logo">
+    <a href="#top" class="back-to-top" data-scroll>Back to top ↑</a>
+  </div>
+  <div class="footer__grid">
+    <div>
+      <p class="footer__heading">Studio</p>
+      <p>Puliyat Lane, Elamakkara</p>
+      <p>Kochi – 682026</p>
+    </div>
+    <div>
+      <p class="footer__heading">Contact</p>
+      <p><a href="tel:+919895314555">+91 98953 14555</a></p>
+      <p><a href="mailto:hello@elementstudio.in">hello@elementstudio.in</a></p>
+    </div>
+    <div>
+      <p class="footer__heading">Explore</p>
+      <p><a href="about.html">About</a></p>
+      <p><a href="services.html">Services</a></p>
+      <p><a href="gallery.html">Gallery</a></p>
+      <p><a href="team.html">Team</a></p>
+    </div>
+    <div>
+      <p class="footer__heading">Follow</p>
+      <p><a href="#">Instagram</a></p>
+      <p><a href="#">YouTube</a></p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>&copy; 2026 Element Culture — by RM Productions</span>
+    <span>Kochi, India</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
